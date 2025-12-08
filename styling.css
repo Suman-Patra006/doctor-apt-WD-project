@@ -1,0 +1,194 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+header{
+
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    font-size: 25px;
+    background-color: rgb(8, 75, 142);
+    text-align: center;
+    color:white;
+    position:sticky;
+    top:0;
+    
+}
+.medico a {
+    color: inherit;       
+    text-decoration: none; 
+}
+
+ul.topnav {
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+  margin: 0;
+  padding: 100;
+  background-color: rgb(8, 75, 142);
+  text-align: center;
+  font-weight: 500;
+  font-size: large;
+}
+
+ul.topnav li a {
+  display: block;
+  color: #f1f1f1;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul.topnav li a:hover {
+  background-color: #dddddd;
+  color: black;
+}
+.page {
+    width: 70%;
+    margin: 60px auto;
+    font-family: Arial;
+}
+
+.page h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.primary-btn {
+    background: #00796b;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+}
+.form-section h2{
+    font-family: Verdana;
+    text-align: center;
+    font-size: 30px;
+}
+.form-container{
+    margin: 10px auto;
+    width: 100%;
+}    
+.apt-form label{
+    display: block;
+    margin:10px 0 5px;
+    font-weight: bold;
+}
+
+.apt-form input[type="text"],
+.apt-form input[type="email"],
+.apt-form input[type="date"]{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    margin-bottom:10px;
+}
+
+.apt-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-between;
+    gap: 50px;
+    width:70%;
+    margin-left: 230px;
+    background-color: rgb(23, 76, 135);
+    padding:30px;
+    border-radius: 10px;
+    color:white;
+    justify-content: center;
+}
+
+.left, .right {
+    width: 70%;
+}
+
+.apt-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.apt-form input[type="text"],
+.apt-form input[type="email"],
+.apt-form input[type="date"] {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 15px;
+}
+
+
+.end-button {
+    text-align: center;
+    margin-top: 10px auto;
+}
+
+.end {
+    padding: 12px 30px;
+    background: #00796b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.doc-grid{
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    gap: 10px;
+    padding:40px;
+}
+.doc-card{
+    display: flex;
+    gap:10px;
+    border-radius: 12px;
+    padding: 10px;
+    border: solid rgba(0, 0, 0, 0.341);
+    
+}
+.doc-card img{
+    width:300px;
+    height: 200px;
+    object-fit: center;
+    border-radius: 10px;
+    justify-content: left;
+}
+.footer {
+    background-color: rgb(8, 75, 142); 
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+    position:fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgb(8, 75, 142); 
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+    margin: 0; 
+}
+.footer h2 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.footer p {
+    margin: 8px 0;
+    font-size: 18px;
+}
+
+.footer .copyright {
+    margin-top: 10px;
+    font-size: 16px;
+    opacity: 0.8;
+  
+}

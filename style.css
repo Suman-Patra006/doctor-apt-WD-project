@@ -1,0 +1,336 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+header{
+
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    font-size: 25px;
+    background-color: rgb(8, 75, 142);
+    text-align: center;
+    color:white;
+    position:sticky;
+    top:0;
+    
+}
+
+ul.topnav {
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+  margin: 0;
+  padding: 100;
+  background-color: rgb(8, 75, 142);
+  text-align: center;
+  font-weight: 500;
+  font-size: large;
+}
+
+ul.topnav li a {
+  display: block;
+  color: #f1f1f1;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul.topnav li a:hover {
+  background-color: #dddddd;
+  color: black;
+}
+
+.main {
+    height: 65vh;  
+    background-image: url("https://plus.unsplash.com/premium_photo-1661346028312-5fa83435f5c0?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZG9jdG9yJTIwYmFja2dyb3VuZHxlbnwwfHwwfHx8MA%3D%3D");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    text-align:center;
+   
+}
+.medico a {
+    color: inherit;       
+    text-decoration: none; 
+}
+
+.heading h1 {
+    font-size: 60px;
+    font-weight: 3000;
+    margin-left: 20px;
+    text-transform: capitalize;
+    text-align: justify;
+    margin-top: 0.5px;
+}
+
+.heading p {
+    font-size: 20px;
+    font-weight: 3000;
+    text-align: left;
+    margin-left: 20px;
+    
+}
+.header-btn{
+    background-color:rgba(2, 65, 128, 0.855);
+    color:rgb(255, 255, 255);
+    font-weight: 900;
+    font-size:17px;
+    padding:15px 35px;
+    border-radius:8px;
+    border-color:rgba(2, 65, 128, 0.855);
+    margin-right:200px;
+}
+.header-btn:hover{
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+    cursor:pointer;
+}  
+.header-btn a {
+    color: inherit;       
+    text-decoration: none; 
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    margin:0 auto;
+    gap:0;
+    max-width: 1200px;
+    width: 100%;
+
+}
+
+.case h2{
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    font-style: normal;
+    
+}
+.case{
+    
+    text-align: center;
+    border: solid rgb(0, 100, 100);
+    background-color:rgb(0, 100, 100);
+    padding: 50px;
+    color: white;
+    font-size: 20px;
+    width: 33%;
+    }
+
+.online h2{
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    
+}
+.online h3{
+    text-align: center;
+}
+.online{
+   
+    text-align: center;
+    border: solid rgb(1, 37, 91);
+    width: 33%;
+    background-color:rgb(1, 37, 91);
+    padding: 50px;
+    color: white;
+    font-size: 18px;
+    }
+   
+.time h2{
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    
+}
+.time{
+    
+    text-align: center;
+    border: solid rgb(58, 1, 83);
+    width:33%;
+    background-color:rgb(58, 1, 83);
+    padding: 50px;
+    color: white;
+    font-size: 18px;
+    }
+.choose .heading{
+    font-size: 50px;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color:rgb(12, 80,175);
+
+
+}        
+.choose {
+    font-size: 30px;
+    
+}
+.choose h1{
+    color:rgb(12, 80, 175);
+    margin-bottom: 5px;
+}
+.stats {
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+    text-align: center;
+    justify-content: center;
+    margin-bottom: 60px;
+} 
+.stats div:hover {
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+}
+
+.docs h1{
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-left:50px;
+}
+.docs b{
+    font-size: 20px;
+}
+
+.doc-grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+    padding:40px;
+}
+.doc-card{
+    display: flex;
+    gap:20px;
+    border-radius: 12px;
+    padding: 20px;
+    border: solid rgba(0, 0, 0, 0.341);
+    
+}
+.doc-card button{
+    background-color:rgba(3, 137, 158, 0.855);
+    color:rgb(255, 255, 255);
+    font-weight: 900;
+    font-size:16px;
+    padding:15px 35px;
+    border-radius:8px;
+    border-color:rgba(3, 137, 158, 0.855);
+}
+.doc-card button:hover{
+    transform: translateY(-5px);
+    transition: 0.3s ease;
+    cursor:pointer;
+
+}
+
+.doc-card img{
+    width:300px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    justify-content: left;
+}
+.form-section h2{
+    font-family: Verdana;
+    text-align: center;
+    font-size: 30px;
+}
+.form-container{
+    margin: 40px auto;
+    width: 100%;
+}    
+.apt-form label{
+    display: block;
+    margin:10px 0 5px;
+    font-weight: bold;
+}
+
+.apt-form input[type="text"],
+.apt-form input[type="email"],
+.apt-form input[type="date"]{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+    margin-bottom:10px;
+}
+
+.apt-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-between;
+    gap: 50px;
+    width:70%;
+    margin-left: 230px;
+    background-color: rgb(23, 76, 135);
+    padding:30px;
+    border-radius: 10px;
+    color:white;
+    justify-content: center;
+}
+
+.left, .right {
+    width: 70%;
+}
+
+.apt-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.apt-form input[type="text"],
+.apt-form input[type="email"],
+.apt-form input[type="date"] {
+    width: 100%;
+    padding: 6px;
+    margin-bottom: 15px;
+}
+
+
+.end-button {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.end {
+    padding: 12px 30px;
+    background: #00796b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.footer {
+    background-color: rgb(8, 75, 142); 
+    color: white;
+    text-align: center;
+    padding: 30px 10px;
+    margin-top: 20px;
+    
+}
+
+.footer h2 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.footer p {
+    margin: 8px 0;
+    font-size: 18px;
+}
+
+.footer .copyright {
+    margin-top: 10px;
+    font-size: 16px;
+    opacity: 0.8;
+}
